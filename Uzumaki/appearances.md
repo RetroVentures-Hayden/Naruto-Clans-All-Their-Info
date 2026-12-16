@@ -1,31 +1,40 @@
 # Uzumaki Clan - Appearances Index
 
-Episode/chapter appearance references per member go here.
-Copyrighted frames are not stored in this repo.
+Episode/chapter appearance references per member. Copyrighted frames
+are not stored in this repo.
 
-## Ashina Uzumaki (clan leader)
-- TODO: episode/chapter list
+## Naruto Uzumaki
+- Manga: chapter 1 onward (main character, nearly every chapter)
+- Anime: Naruto ep 1 onward; Shippuden ep 1 onward; Boruto recurring
 
-## Mito Uzumaki (Hashirama's wife, first Nine-Tails jinchuriki)
-- TODO: episode/chapter list
+## Kushina Uzumaki
+- Manga: chapters 382 (photo/mention), 498-504 (flashback, Nine-Tails attack)
+- Anime: Shippuden eps 168, 246-249, 349-361 (flashbacks)
 
-## Kushina Uzumaki (Naruto's mother, second jinchuriki, Adamantine Sealing Chains)
-- TODO: episode/chapter list
+## Mito Uzumaki
+- Manga: chapters 500, 545 (flashback mentions)
+- Anime: Shippuden eps 246, 500s flashbacks
 
-## Naruto Uzumaki (Seventh Hokage, third jinchuriki)
-- TODO: episode/chapter list
+## Nagato (Pain)
+- Manga: chapters 372-449 (Pain arc), 551-552 (Edo Tensei)
+- Anime: Shippuden eps 128-175, 298-299
 
-## Nagato (Pain, Rinnegan vessel)
-- TODO: episode/chapter list
+## Karin
+- Manga: chapters 348 onward (Hebi/Taka), war arc 567-699
+- Anime: Shippuden eps 115 onward
+
+## Ashina Uzumaki
+- Manga: chapter 500 (flashback panel)
+- Anime: Shippuden flashback cameo
 
 ## Fuso (Nagato's mother)
-- TODO: episode/chapter list
-
-## Karin (sensor/healer, awakened sealing chains)
-- TODO: episode/chapter list
+- Manga: chapter 445 (flashback)
+- Anime: Shippuden ep 172
 
 ## Boruto Uzumaki
-- TODO: episode/chapter list
+- Manga: chapter 700, Boruto series main character
+- Anime: Boruto ep 1 onward
 
-## Himawari Uzumaki (Kurama reincarnated in her)
-- TODO: episode/chapter list
+## Himawari Uzumaki
+- Manga: chapter 700, Boruto series recurring
+- Anime: Boruto ep 1 onward; Kurama reincarnation arc (Two Blue Vortex manga)
